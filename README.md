@@ -1,6 +1,6 @@
 # [お天気ルーレットおみくじ](https://otenki-omikuji.vercel.app/)
 
-[![Image from Gyazo](https://i.gyazo.com/1c85719846e729406564c77a90fb0e7c.png)](https://otenki-omikuji.vercel.app/)
+[![お天気ルーレットおみくじ](public/OGP.png)](https://otenki-omikuji.vercel.app/)
 
 - React（JavaScript）をキャッチアップし始めて１週間後、４日間（20時間）で作ったミニアプリです！
 - 「**Reactのキャッチアップの為、"書く力"より先に"読み取って修正する力"をつけるため**のミニアプリ」です。    
@@ -13,7 +13,7 @@
 ## 当サービス概要
 - 気象庁さんの予報データでおみくじが引けます！
 - 遊んでいただいた皆様の感想はこちら → [#お天気ルーレットおみくじ](https://x.com/search?q=%23お天気ルーレットおみくじ&src=recent_search_click&f=live)
-  <img src="https://gyazo.com/75a9a31080f420ce89b00840651acba0.gif" alt="Image from Gyazo" width="500"/>
+  <img src="docs/images/play.gif" alt="ルーレットを止めて、おみくじの結果が出るまでの画面" width="500"/>
   
 |       | 技術スタック                         |
 |---------|------------------------------|
